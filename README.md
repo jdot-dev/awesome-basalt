@@ -20,6 +20,7 @@ Entries marked **Official** are maintained by the Basalt project.
 - [Coding agents](#coding-agents)
 - [Client setup](#client-setup)
 - [Other GPUs](#other-gpus)
+- [Community & extras](#community--extras)
 
 ## Desktop & terminal
 
@@ -88,6 +89,11 @@ This uses [OpenCode's gateway discovery](https://opencode.ai/docs/providers/#gat
 - [basalt-rocm](https://github.com/dardeaw/basalt-rocm) - Linux AMD ROCm/HIP fork for RDNA 4 (`gfx1200` and `gfx1201`) GPUs with native WMMA and hipGraph optimizations; RDNA 3 support is experimental.
 - [Emerald](https://github.com/BenGoldfeder17/Emerald) - Windows on Arm fork for RTX Spark N1X laptops that adds N1X engine options, tested model presets and a single installer with an optional DeskDive controller.
 - [Nest-LLM](https://github.com/ouroborosofficial/Nest-LLM) - Basalt fork with NVFP-Dual and EXL3 quantization and hardware-matched recipes for 16 GB and larger Blackwell GPUs on Windows and Linux.
+
+## Community & extras
+
+- [Discord](https://discord.gg/HMakYWw9G6) - **Official.** Ask questions, share benchmark runs and talk to the Basalt community.
+- [Pixel mascots](https://github.com/DumiFlex/pixel-mascots) - Fan-made animated pixel mascots for Pi, OpenCode, DeepSeek Harness, ComfyUI and the desktop on Windows, macOS and Linux, including Salty, a living version of Basalt's mascot that reacts to loading a model, thinking and tool use. MIT, not affiliated with the Basalt project.
 
 ## Contributing
 
