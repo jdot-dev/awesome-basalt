@@ -1,0 +1,55 @@
+name: Stars
+
+# Star counts are live shields.io badges, so this only adds badges to entries that
+# arrived without one (for example from a merged pull request).
+on:
+  push:
+    branches: [main]
+    paths: [README.md]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-bot
+  cancel-in-progress: false
+
+jobs:
+  badges:
+    if: github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Refresh and publish star badges
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # A queued run may start after other README edits have landed.
+          git fetch --quiet origin "$GITHUB_REF"
+          for attempt in 1 2 3; do
+            base=$(git rev-parse FETCH_HEAD)
+            git switch --quiet --detach "$base"
+            echo "Checking badges at $base (attempt $attempt)"
+            python3 scripts/update-stars.py
+            npx --yes awesome-lint
+            publish_status=0
+            if ! git diff --quiet -- README.md; then
+              git commit -m "Add star badges to new entries" -- README.md
+              if git push origin "HEAD:$GITHUB_REF"; then
+                exit 0
+              fi
+              publish_status=1
+            fi
+
+            git fetch --quiet origin "$GITHUB_REF"
+            if [ "$(git rev-parse FETCH_HEAD)" = "$base" ]; then
+              exit "$publish_status"
+            fi
+          done
+          echo "::error::The branch changed during all three badge update attempts."
+          exit 1

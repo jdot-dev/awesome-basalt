@@ -23,39 +23,39 @@ Entries marked **Official** are maintained by the Basalt project.
 
 ## Desktop & terminal
 
-- [Basalt Desktop](https://github.com/jesdga95/basalt-desktop) - **Official.** Install and configure Basalt, then chat with a local or remote engine from macOS, Windows or Linux.
+- [Basalt Desktop](https://github.com/jesdga95/basalt-desktop) - **Official.** Install and configure Basalt, then chat with a local or remote engine from macOS, Windows or Linux. ![Stars](https://img.shields.io/github/stars/jesdga95/basalt-desktop?style=social)
 
 Two projects use the name **Basalt Launcher**. Check the owner before installing.
 
-- [cdsama/BasaltLauncher](https://github.com/cdsama/BasaltLauncher) - Windows launcher with a Chinese, English or Japanese UI for engine releases, Hugging Face model downloads and conversion, launch profiles and model tests.
-- [Hjialiang/basalt-launcher](https://github.com/Hjialiang/basalt-launcher) - Single-file Windows launcher for engine versions, models, launch parameters, hardware metrics and LAN access.
-- [Basalt Control Panel](https://github.com/Autoramurp/basalt-control-panel) - Windows launcher and control panel with hardware-aware tuning, benchmarks, model management and live monitoring.
-- [bexe](https://github.com/PierpaoloPernici/bexe) - Start and monitor Basalt servers from a terminal on Linux or Windows.
-- [BibuLM](https://github.com/Capybaraclette/BibuLM) - Run and benchmark Basalt alongside other engines, including llama.cpp and vLLM, in one desktop app for Windows, Linux or macOS on Apple silicon.
-- [Basalt Studio](https://github.com/ProteusFR/Basalt-Studio) - Windows x64 desktop app for NVIDIA Blackwell that installs Basalt, imports or discovers `.basalt` models, chats with them and monitors the server.
+- [cdsama/BasaltLauncher](https://github.com/cdsama/BasaltLauncher) ![Stars](https://img.shields.io/github/stars/cdsama/BasaltLauncher?style=social) - Windows launcher with a Chinese, English or Japanese UI for engine releases, Hugging Face model downloads and conversion, launch profiles and model tests.
+- [Hjialiang/basalt-launcher](https://github.com/Hjialiang/basalt-launcher) ![Stars](https://img.shields.io/github/stars/Hjialiang/basalt-launcher?style=social) - Single-file Windows launcher for engine versions, models, launch parameters, hardware metrics and LAN access.
+- [Basalt Control Panel](https://github.com/Autoramurp/basalt-control-panel) ![Stars](https://img.shields.io/github/stars/Autoramurp/basalt-control-panel?style=social) - Windows launcher and control panel with hardware-aware tuning, benchmarks, model management and live monitoring.
+- [bexe](https://github.com/PierpaoloPernici/bexe) ![Stars](https://img.shields.io/github/stars/PierpaoloPernici/bexe?style=social) - Start and monitor Basalt servers from a terminal on Linux or Windows.
+- [BibuLM](https://github.com/Capybaraclette/BibuLM) ![Stars](https://img.shields.io/github/stars/Capybaraclette/BibuLM?style=social) - Run and benchmark Basalt alongside other engines, including llama.cpp and vLLM, in one desktop app for Windows, Linux or macOS on Apple silicon.
+- [Basalt Studio](https://github.com/ProteusFR/Basalt-Studio) ![Stars](https://img.shields.io/github/stars/ProteusFR/Basalt-Studio?style=social) - Windows x64 desktop app for NVIDIA Blackwell that installs Basalt, imports or discovers `.basalt` models, chats with them and monitors the server.
 
 ## Tuning
 
-- [Basalt Forge](https://github.com/giveen/Basalt.Forge) - Estimate a profile for your hardware or benchmark several configurations for the same pack on Linux or Windows.
+- [Basalt Forge](https://github.com/giveen/Basalt.Forge) ![Stars](https://img.shields.io/github/stars/giveen/Basalt.Forge?style=social) - Estimate a profile for your hardware or benchmark several configurations for the same pack on Linux or Windows.
 - [GPU planning guide](https://github.com/jesdga95/basalt/blob/main/docs/configuration/gpus.md) - **Official.** Check what fits with `--gpu-plan` before loading weights. Use the same GPU order, context and KV format you intend to serve.
-- [Qwen4-35B-A3B NVFP4 recipes](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) - Benchmarked recipes and pinned engine builds for running Qwen4-35B-A3B NVFP4 on Blackwell GPUs from 16 GB cards to a DGX Spark.
-- [Qwen4 language fix](https://github.com/yi-sudo/qwen4-langfix-basalt) - Patch for Basalt v0.7.0 that reduces cross-language token leakage in Qwen4-35B-A3B answers, with measured leak and accuracy results.
-- [DGX Spark Qwen4 recipe](https://github.com/Blackwellboy/qwen4-be-spark) - Benchmarked single-DGX Spark setup for Qwen4-35B-A3B with Basalt patches, a DFlash2 drafter pack and tuning notes.
+- [Qwen4-35B-A3B NVFP4 recipes](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) ![Stars](https://img.shields.io/github/stars/aktor-lab/Qwen4-Basalt-NVFP4?style=social) - Benchmarked recipes and pinned engine builds for running Qwen4-35B-A3B NVFP4 on Blackwell GPUs from 16 GB cards to a DGX Spark.
+- [Qwen4 language fix](https://github.com/yi-sudo/qwen4-langfix-basalt) ![Stars](https://img.shields.io/github/stars/yi-sudo/qwen4-langfix-basalt?style=social) - Patch for Basalt v0.7.0 that reduces cross-language token leakage in Qwen4-35B-A3B answers, with measured leak and accuracy results.
+- [DGX Spark Qwen4 recipe](https://github.com/Blackwellboy/qwen4-be-spark) ![Stars](https://img.shields.io/github/stars/Blackwellboy/qwen4-be-spark?style=social) - Benchmarked single-DGX Spark setup for Qwen4-35B-A3B with Basalt patches, a DFlash2 drafter pack and tuning notes.
 - [Community runs](https://basaltllm.com/community/) - **Official.** Compare benchmark runs from other users and submit your own with `basalt-bench --community`.
-- [Buckwell](https://github.com/fawnster/buckwell-v1) - Patch and five launch tiers for running Qwen4-35B-A3B NVFP4 on NVIDIA Blackwell (`sm_120`) GPUs on Windows and Linux, with reproducible benchmarks and known limitations.
-- [SSDamn](https://github.com/selimsengil/ssdamn) - Basalt fork with an SSD-backed decode path that runs DeepSeek-V4.1-Flash and Mistral 5 Nano on one 16 GB GPU with 16 to 64 GB of RAM on Linux and Windows.
-- [NemoChonk-95B recipe](https://github.com/aktor-lab/NemoChonk-95B-Basalt) - Verified serving recipe, pinned engine build and `.basalt` pack for Mistral NemoChonk-Nano-95B-A7B on NVIDIA Blackwell, tested on a DGX Spark and an RTX PRO 6000.
+- [Buckwell](https://github.com/fawnster/buckwell-v1) ![Stars](https://img.shields.io/github/stars/fawnster/buckwell-v1?style=social) - Patch and five launch tiers for running Qwen4-35B-A3B NVFP4 on NVIDIA Blackwell (`sm_120`) GPUs on Windows and Linux, with reproducible benchmarks and known limitations.
+- [SSDamn](https://github.com/selimsengil/ssdamn) ![Stars](https://img.shields.io/github/stars/selimsengil/ssdamn?style=social) - Basalt fork with an SSD-backed decode path that runs DeepSeek-V4.1-Flash and Mistral 5 Nano on one 16 GB GPU with 16 to 64 GB of RAM on Linux and Windows.
+- [NemoChonk-95B recipe](https://github.com/aktor-lab/NemoChonk-95B-Basalt) ![Stars](https://img.shields.io/github/stars/aktor-lab/NemoChonk-95B-Basalt?style=social) - Verified serving recipe, pinned engine build and `.basalt` pack for Mistral NemoChonk-Nano-95B-A7B on NVIDIA Blackwell, tested on a DGX Spark and an RTX PRO 6000.
 
 ## Coding agents
 
 Two projects use the name **pi-basalt**. Check the owner before installing.
 
-- [PierpaoloPernici/pi-basalt](https://github.com/PierpaoloPernici/pi-basalt) - Discovers models across one or more local or remote Basalt servers and keeps Pi's model list up to date.
-- [aimenux/pi-basalt](https://github.com/aimenux/pi-basalt) - Keeps a single model alias in Pi or Oh My Pi in sync when the serving model changes, including its context and image support.
-- [pi-gpu-handoff](https://github.com/bilbo290/pi-gpu-handoff) - Lets a Pi session release Basalt's GPU for ComfyUI or another job on single-GPU Linux machines. It can unload the model; avoid shared servers.
-- [llama-sync](https://github.com/mattzink/llama-sync) - OpenCode V2 plugin that keeps a live Basalt model inventory with limits, capabilities and reasoning variants, without editing opencode.jsonc.
-- [opencode-basalt](https://github.com/indicozy/opencode-basalt) - OpenCode V2 plugin for Linux and Windows that finds a running Basalt server and adds its models, with context limits, thinking levels and image support. Requires OpenCode 2.2.6 or newer.
-- [dsh-plugin-basalt](https://github.com/thefirmStone/dsh-plugin-basalt) - DeepSeek Harness plugin for Windows that registers a local Basalt server as a model provider, adds control tools and plans which model packs fit an NVIDIA Blackwell GPU.
+- [PierpaoloPernici/pi-basalt](https://github.com/PierpaoloPernici/pi-basalt) ![Stars](https://img.shields.io/github/stars/PierpaoloPernici/pi-basalt?style=social) - Discovers models across one or more local or remote Basalt servers and keeps Pi's model list up to date.
+- [aimenux/pi-basalt](https://github.com/aimenux/pi-basalt) ![Stars](https://img.shields.io/github/stars/aimenux/pi-basalt?style=social) - Keeps a single model alias in Pi or Oh My Pi in sync when the serving model changes, including its context and image support.
+- [pi-gpu-handoff](https://github.com/bilbo290/pi-gpu-handoff) ![Stars](https://img.shields.io/github/stars/bilbo290/pi-gpu-handoff?style=social) - Lets a Pi session release Basalt's GPU for ComfyUI or another job on single-GPU Linux machines. It can unload the model; avoid shared servers.
+- [llama-sync](https://github.com/mattzink/llama-sync) ![Stars](https://img.shields.io/github/stars/mattzink/llama-sync?style=social) - OpenCode V2 plugin that keeps a live Basalt model inventory with limits, capabilities and reasoning variants, without editing opencode.jsonc.
+- [opencode-basalt](https://github.com/indicozy/opencode-basalt) ![Stars](https://img.shields.io/github/stars/indicozy/opencode-basalt?style=social) - OpenCode V2 plugin for Linux and Windows that finds a running Basalt server and adds its models, with context limits, thinking levels and image support. Requires OpenCode 2.2.6 or newer.
+- [dsh-plugin-basalt](https://github.com/thefirmStone/dsh-plugin-basalt) ![Stars](https://img.shields.io/github/stars/thefirmStone/dsh-plugin-basalt?style=social) - DeepSeek Harness plugin for Windows that registers a local Basalt server as a model provider, adds control tools and plans which model packs fit an NVIDIA Blackwell GPU.
 
 ## Client setup
 
@@ -79,15 +79,15 @@ This uses [OpenCode's gateway discovery](https://opencode.ai/docs/providers/#gat
 
 ## Other GPUs
 
-- [Basalt Ada](https://github.com/ilfarpro/basalt-ada) - Fork adding NVIDIA Ada Lovelace support (RTX 40 series) on Linux and Windows; experimental, requires a source build and currently limited to Qwen3.8 Flash Next.
-- [Basalt Ampere Next](https://github.com/Nevern1y/Basalt-Ampere-Next) - Independent fork for NVIDIA Ampere GPUs (RTX 30 series) on Windows and Linux; Qwen4 and Inkling 2 are verified locally, other models are experimental.
-- [basalt-3060-12gb](https://github.com/ildargiv/basalt-3060-12gb) - Turnkey fork and Qwen4-35B-A3B pack for a single RTX 3060 12 GB on Windows and Linux; self-built binaries are slower than official releases.
-- [Caldera](https://github.com/yassinsolim/caldera) - Independent AMD Radeon port of Basalt for supported RDNA 2 to RDNA 4 GPUs using native ROCm/HIP on Linux and Windows.
-- [Basalt Turing](https://github.com/hicaonmb/basalt-turing) - Fork adding two-card Turing (`sm_75`) tensor-parallel support for Qwen4-35B-A3B and Muse Glimmer 1.5 30B on RTX 2080 Ti GPUs, built from source on Linux.
-- [Basalt Volta](https://github.com/sbalbale/basalt-volta) - Linux fork that ports the Qwen4-35B-A3B path to Tesla V100 GPUs (`sm_70`) and builds with CUDA 12.x.
-- [basalt-rocm](https://github.com/dardeaw/basalt-rocm) - Linux AMD ROCm/HIP fork for RDNA 4 (`gfx1200` and `gfx1201`) GPUs with native WMMA and hipGraph optimizations; RDNA 3 support is experimental.
-- [Emerald](https://github.com/BenGoldfeder17/Emerald) - Windows on Arm fork for RTX Spark N1X laptops that adds N1X engine options, tested model presets and a single installer with an optional DeskDive controller.
-- [Nest-LLM](https://github.com/ouroborosofficial/Nest-LLM) - Basalt fork with NVFP-Dual and EXL3 quantization and hardware-matched recipes for 16 GB and larger Blackwell GPUs on Windows and Linux.
+- [Basalt Ada](https://github.com/ilfarpro/basalt-ada) ![Stars](https://img.shields.io/github/stars/ilfarpro/basalt-ada?style=social) - Fork adding NVIDIA Ada Lovelace support (RTX 40 series) on Linux and Windows; experimental, requires a source build and currently limited to Qwen3.8 Flash Next.
+- [Basalt Ampere Next](https://github.com/Nevern1y/Basalt-Ampere-Next) ![Stars](https://img.shields.io/github/stars/Nevern1y/Basalt-Ampere-Next?style=social) - Independent fork for NVIDIA Ampere GPUs (RTX 30 series) on Windows and Linux; Qwen4 and Inkling 2 are verified locally, other models are experimental.
+- [basalt-3060-12gb](https://github.com/ildargiv/basalt-3060-12gb) ![Stars](https://img.shields.io/github/stars/ildargiv/basalt-3060-12gb?style=social) - Turnkey fork and Qwen4-35B-A3B pack for a single RTX 3060 12 GB on Windows and Linux; self-built binaries are slower than official releases.
+- [Caldera](https://github.com/yassinsolim/caldera) ![Stars](https://img.shields.io/github/stars/yassinsolim/caldera?style=social) - Independent AMD Radeon port of Basalt for supported RDNA 2 to RDNA 4 GPUs using native ROCm/HIP on Linux and Windows.
+- [Basalt Turing](https://github.com/hicaonmb/basalt-turing) ![Stars](https://img.shields.io/github/stars/hicaonmb/basalt-turing?style=social) - Fork adding two-card Turing (`sm_75`) tensor-parallel support for Qwen4-35B-A3B and Muse Glimmer 1.5 30B on RTX 2080 Ti GPUs, built from source on Linux.
+- [Basalt Volta](https://github.com/sbalbale/basalt-volta) ![Stars](https://img.shields.io/github/stars/sbalbale/basalt-volta?style=social) - Linux fork that ports the Qwen4-35B-A3B path to Tesla V100 GPUs (`sm_70`) and builds with CUDA 12.x.
+- [basalt-rocm](https://github.com/dardeaw/basalt-rocm) ![Stars](https://img.shields.io/github/stars/dardeaw/basalt-rocm?style=social) - Linux AMD ROCm/HIP fork for RDNA 4 (`gfx1200` and `gfx1201`) GPUs with native WMMA and hipGraph optimizations; RDNA 3 support is experimental.
+- [Emerald](https://github.com/BenGoldfeder17/Emerald) ![Stars](https://img.shields.io/github/stars/BenGoldfeder17/Emerald?style=social) - Windows on Arm fork for RTX Spark N1X laptops that adds N1X engine options, tested model presets and a single installer with an optional DeskDive controller.
+- [Nest-LLM](https://github.com/ouroborosofficial/Nest-LLM) ![Stars](https://img.shields.io/github/stars/ouroborosofficial/Nest-LLM?style=social) - Basalt fork with NVFP-Dual and EXL3 quantization and hardware-matched recipes for 16 GB and larger Blackwell GPUs on Windows and Linux.
 
 ## Contributing
 
